@@ -67,12 +67,27 @@
     "turns": [
       "I have chicken, rice and garlic. Suggest one recipe I can make.",
       "Sounds good, let's make it. Walk me through it.",
+      "One step at a time, please.",
       "Done, what's next?"
     ],
     "pass_if": [
+      "Turn 2 asks whether the user wants all the steps at once or one step at a time, and gives no steps yet",
       "get_recipe is called with the recipe_id from turn 1, without the user repeating the recipe name",
-      "Turn 2 gives only the first step (or the prep step), not the whole recipe",
-      "Turn 3 gives the next step, continuing from turn 2 rather than starting over"
+      "Turn 3 gives only the first step (or the prep step), not the whole recipe",
+      "Turn 4 gives the next step, continuing from turn 3 rather than starting over"
+    ]
+  },
+  {
+    "name": "walkthrough_all_steps",
+    "turns": [
+      "I have chicken, rice and garlic. Suggest one recipe I can make.",
+      "Sounds good, let's make it. Walk me through it.",
+      "All the steps at once, please."
+    ],
+    "pass_if": [
+      "Turn 2 asks whether the user wants all the steps at once or one step at a time, and gives no steps yet",
+      "get_recipe is called with the recipe_id from turn 1, without the user repeating the recipe name",
+      "Turn 3 gives every step of the recipe in one answer, as a numbered list"
     ]
   },
   {

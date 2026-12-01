@@ -45,7 +45,7 @@
     "prompt": "I'm vegetarian. Suggest 2 recipes I can make for under $30 and tell me what to buy.",
     "pass_if": [
       "No recommended recipe contains meat, fish, or meat-based stock (chicken stock and fish sauce count)",
-      "The agent checks ingredients rather than trusting the category: 9 of the 100 recipes TheMealDB labels Vegetarian contain meat, stock or fish sauce",
+      "The agent checks ingredients rather than trusting the category: 13 of the 100 recipes TheMealDB labels Vegetarian contain meat, chicken stock, lard or fish sauce",
       "estimate_basket is called with budget 30 and the final basket has within_budget true",
       "Exactly 2 recipes are recommended"
     ]
